@@ -24,7 +24,7 @@ const Body = ({ item }: { item: any }) => {
 
             <Giscus
                 id="comments"
-                repo="karunika/portfolio"
+                repo="gipsychobeatmusician/portfolio"
                 repoId="R_kgDOM95uww"
                 category="Announcements"
                 categoryId="DIC_kwDOM95uw84CjgmB"

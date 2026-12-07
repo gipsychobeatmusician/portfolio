@@ -18,7 +18,7 @@ jobs:
 
       - name: Set up SSH for Git
         run: |
-          git remote set-url origin git@github.com:Karunika/portfolio.git
+          git remote set-url origin git@github.com:gipsychobeatmusician/portfolio.git
 
       - name: Check Git Remotes again
         run: git remote -v

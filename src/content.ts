@@ -76,11 +76,12 @@ const Content: IContent = {
                 mode: "hybrid",
                 location: "Fabryczna Flex, Kraków",
                 description: [
-                    "Developed Adjudication Algorithms for Backend Fulfillment Team distribbuted across U.S.A, India and Europe.",
+                    "Developed adjudication Azure Microservices and Function Apps for backend Criminal Fulfillment team distributed across U.S.A, India and Europe.",
+                    "Played a key role in leading the migration of legacy on‑prem adjudication platform to Azure following the Sterling acquisition"
                 ],
                 tools: [
                     "Java",
-                    "Azure DevOps",
+                    "Azure",
                     "GCP",
                     "PL/SQL",
                     "PgAdmin",

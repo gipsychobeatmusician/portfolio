@@ -1,0 +1,749 @@
+3:I[4707,[],""]
+5:I[36423,[],""]
+6:I[66563,["969","static/chunks/969-f3f8651faff4ca7e.js","257","static/chunks/257-663f6bcd5f23763b.js","859","static/chunks/859-cfe6bb7e7a062921.js","185","static/chunks/app/layout-5da738e06da89403.js"],"default",1]
+4:["id","2MAhSvXdxHLmSoSZizP7fI","d"]
+0:["0cZCs4exSldwAuiZBjUyj",[[["",{"children":["blog",{"children":[["id","2MAhSvXdxHLmSoSZizP7fI","d"],{"children":["__PAGE__?{\"id\":\"2MAhSvXdxHLmSoSZizP7fI\"}",{}]}]}]},"$undefined","$undefined",true],["",{"children":["blog",{"children":[["id","2MAhSvXdxHLmSoSZizP7fI","d"],{"children":["__PAGE__",{},[["$L1","$L2",null],null],null]},[[null,["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children","blog","children","$4","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null],null]},[null,["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children","blog","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5ee9d025bde9e25b.css","precedence":"next","crossOrigin":"$undefined"}]],["$","$L6",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":"404"}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],"notFoundStyles":[]}],"params":{}}]],null],null],["$L7",null]]]]
+8:I[37162,["969","static/chunks/969-f3f8651faff4ca7e.js","373","static/chunks/373-7f60cae59a2f8664.js","100","static/chunks/100-033ed5492bec06ee.js","626","static/chunks/626-253854c0bd6a9b19.js","548","static/chunks/app/blog/%5Bid%5D/page-273518a4618d064d.js"],"default"]
+a:I[56445,["969","static/chunks/969-f3f8651faff4ca7e.js","373","static/chunks/373-7f60cae59a2f8664.js","100","static/chunks/100-033ed5492bec06ee.js","626","static/chunks/626-253854c0bd6a9b19.js","548","static/chunks/app/blog/%5Bid%5D/page-273518a4618d064d.js"],"default"]
+7:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","1",{"charSet":"utf-8"}],["$","title","2",{"children":"Who Pays for Dinner? A Few Million Years of Evolution and the Paradox of Modern Dating"}],["$","meta","3",{"name":"keywords","content":"evolution"}],["$","meta","4",{"property":"og:title","content":"Who Pays for Dinner? A Few Million Years of Evolution and the Paradox of Modern Dating"}],["$","meta","5",{"property":"og:description","content":"evolution"}],["$","meta","6",{"property":"og:locale","content":"en_US"}],["$","meta","7",{"property":"og:image","content":"https://images.ctfassets.net/ud4ywsjg17po/1WOnrm7s9Nww45eUFrPdCP/9ae4a9c3ce9b371efd54a68d3b3606fd/image.png"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"Who Pays for Dinner? A Few Million Years of Evolution and the Paradox of Modern Dating"}],["$","meta","10",{"name":"twitter:description","content":"evolution"}],["$","meta","11",{"name":"twitter:image","content":"https://images.ctfassets.net/ud4ywsjg17po/1WOnrm7s9Nww45eUFrPdCP/9ae4a9c3ce9b371efd54a68d3b3606fd/image.png"}],["$","link","12",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"512x512"}]]
+1:null
+9:T4f93,On evolutionary psychology, feminine desires, gender equality, and the freedom to want what we want.
+
+“Looking for a man in finance, trust fund, 6’5”, blue eyes.”
+
+There is something hilariously revealing about a few seconds of internet-famous lyrics.
+
+We want the height, the looks, the money, the ambition, the emotional intelligence, the protection, the tenderness, and preferably all of it packaged into one human being.
+
+And then, rather ironically, a guy who ticks almost none of your boxes walks into your life, pursues you persistently, and a few months later, you find yourself absolutely head over heels in love with him.
+
+Only to discover that the pursuit was perhaps more exciting to him than the relationship itself. You were the prize, and once he had you, he didn’t quite know what to do with you.
+
+Human romantic behaviour is a beautifully contradictory thing.
+
+From having a man pay for your coffee to receiving an unexpected bouquet of flowers, having him open your car door, or feeling reassured when he puts his arm around you in a crowded nightclub — these seemingly insignificant gestures may offer glimpses into a much deeper psychological history.
+
+In my own dating experience, the dynamics between men and women have been remarkably asymmetrical. Yet we live in a society that increasingly encourages symmetry.
+
+You both work a corporate nine-to-five. You both earn a decent salary. You are perfectly capable of paying for your own dinner.
+
+So why does it still feel romantic when he pays?
+
+And why, somewhere in the back of your mind, do you feel a little guilty for enjoying it?
+
+## Equality, but at what expense?
+
+There are understandable reasons to question traditional gender roles. Financial dependence, rigid expectations of femininity and male authority have historically been used to restrict women’s autonomy.
+
+But does dismantling these structures also require dismantling the psychological preferences that sometimes accompany them?
+
+Are we supposed to stop finding something attractive because it doesn’t align neatly with our contemporary understanding of equality?
+
+In this article, I want to explore some plausible evolutionary explanations for why men and women may experience dating differently.
+
+I am not particularly interested in assigning numerical percentages to nature versus nurture. Nor am I suggesting that every woman desires the same things, or that every man operates according to an identical psychological blueprint.
+
+Human behaviour is far too complicated for that.
+
+What interests me is the possibility that some of our romantic preferences have biological roots that predate the social institutions we now associate them with.
+
+And to understand that possibility, we need to go considerably further back than feminism, capitalism, marriage, or even civilisation itself.
+
+We need to start with a sperm and an egg.
+
+## The original biological inequality
+
+One of the most fundamental reproductive differences between males and females begins at the microscopic level.
+
+Evolutionary biologists call it anisogamy — the difference in size and characteristics between male and female reproductive cells.
+
+The sperm: small, mobile, produced in abundance and relatively inexpensive to produce individually.
+
+The ovum: large, resource-rich, limited in number and typically released once during a menstrual cycle.
+
+This seemingly insignificant biological asymmetry has potentially enormous evolutionary implications.
+
+A man’s minimum biological contribution to conception can be remarkably small. A woman’s reproductive investment, however, can extend far beyond the egg itself.
+
+Menstruation. Pregnancy. Childbirth. Recovery. Lactation.
+
+Nine months of pregnancy alone represent an extraordinary physiological investment.
+
+Hypothetically, a man could father children with several different women within a relatively short period. A woman cannot carry dozens of pregnancies simultaneously.
+
+From an evolutionary perspective, the minimum biological costs of reproduction are fundamentally unequal.
+
+This brings us to Robert Trivers’ parental investment theory, introduced in 1972. Broadly speaking, it proposes that differences in reproductive investment can influence mating competition and selectivity.
+
+Under ancestral conditions, a poorly chosen sexual encounter could have substantially greater reproductive consequences for a woman than for a man.
+
+A man might, under certain circumstances, increase his reproductive success through multiple sexual partners. A woman might benefit more from carefully evaluating the quality, reliability and willingness to invest of a potential partner.
+
+Physical strength, health, social standing and access to resources could all have represented potentially useful information about a prospective mate.
+
+Interestingly, a 2020 study involving 14,399 participants across 45 countries found that women, on average, placed greater importance on financial prospects in a partner, while men placed greater importance on physical attractiveness and youth.
+
+These are statistical tendencies, not universal rules. They also do not establish how much of these differences is genetic rather than cultural.
+
+And what people claim to want is not necessarily what makes them fall in love. Speed-dating research has found that people’s stated preferences can be surprisingly poor predictors of their actual romantic attraction.
+
+Which might explain what happened to that imaginary man in finance.
+
+## Why didn’t men simply leave?
+
+If the minimum reproductive investment of a male is so small, an interesting question arises.
+
+Why did human males evolve the capacity for such profound emotional attachment, paternal devotion and long-term romantic commitment?
+
+Why stick around when, biologically speaking, you could potentially reproduce again elsewhere?
+
+Among chimpanzees, one of our closest living evolutionary relatives, intensive paternal provisioning is not the norm.
+
+Humans, however, developed a rather expensive problem.
+
+Babies.
+
+Incredibly demanding, disproportionately large-brained, spectacularly helpless babies.
+
+As our ancestors evolved upright locomotion and increasingly large brains, the relationship between childbirth, pelvic anatomy, maternal energy expenditure and infant development became particularly complicated.
+
+The precise evolutionary explanation for human infant helplessness remains debated, but the outcome is unmistakable.
+
+A newborn chimpanzee can cling to its mother’s body relatively early in life. A newborn horse can stand within hours. Many young animals become independently mobile astonishingly quickly.
+
+A human newborn, meanwhile, cannot even support the weight of its own head.
+
+And long after learning to walk, human children remain dependent on others for years.
+
+Imagine raising one under prehistoric conditions.
+
+Gathering food, nursing an infant, protecting yourself from predators, maintaining shelter and caring for other children — without supermarkets, hospitals, maternity leave or a food delivery app.
+
+Suddenly, having someone who sticks around becomes an enormous advantage.
+
+Paternal investment, cooperation between partners, and assistance from extended family and the wider community could significantly improve the prospects of raising surviving offspring.
+
+Men who invested in their children could, under certain circumstances, achieve greater reproductive success than those who pursued additional mating opportunities at the expense of existing offspring.
+
+This is one of the proposed explanations for the evolution of human pair-bonding and paternal care.
+
+Of course, human monogamy is neither universal nor attributable to one evolutionary event. Our ancestors developed remarkably flexible systems of mating, parenting and cooperation.
+
+But there is something wonderfully amusing about the possibility that some of humanity’s most celebrated experiences — eternal love, romantic poetry, Shakespearean sonnets, Valentine’s Day and entire genres of cinema — owe part of their evolutionary history to an exceptionally helpless toddler somewhere in the prehistoric wilderness.
+
+## Flowers, dinner dates and the evolutionary logic of courtship
+
+Now imagine being an ancestral woman attempting to distinguish between two men.
+
+One is interested in a sexual encounter.
+
+The other is interested in a sexual encounter and is willing to remain present, invest resources, provide protection and participate in raising a child.
+
+How do you tell them apart?
+
+Unfortunately, there is no questionnaire that reliably establishes someone’s intentions.
+
+But there is behaviour.
+
+Time. Effort. Consistency. Generosity. Patience. Emotional attentiveness.
+
+From an evolutionary perspective, courtship may partly function as a means of evaluating a potential partner’s willingness to invest.
+
+Someone who dedicates time, attention and resources to another person may be communicating something beyond immediate attraction.
+
+Perhaps this is part of what makes certain romantic gestures so emotionally compelling.
+
+The flowers themselves are practically useless. They wilt within a week. You probably earn enough to buy them yourself.
+
+The coffee costs four euros. You are not in financial distress.
+
+And you are perfectly capable of opening your own car door.
+
+Yet the gesture feels good.
+
+Perhaps because the object itself is not necessarily what matters.
+
+It is what the object represents.
+
+I thought about you.
+
+I am willing to make an effort for you.
+
+Your well-being matters to me.
+
+This is not to suggest that paying for dinner proves a man’s suitability as a partner. People can perform generosity, manufacture affection and use courtship strategically.
+
+An expensive bouquet is not a certificate of emotional maturity. Persistent pursuit is not proof of commitment, particularly when it disregards someone else’s boundaries.
+
+The distinction between someone who wants to win you and someone who wants to love you often becomes apparent only when the pursuit is over.
+
+Nevertheless, the psychological appeal of being invested in is worth examining.
+
+## We experience feelings, not evolutionary calculations
+
+Here is where things become particularly interesting.
+
+None of this needs to be conscious.
+
+A woman receiving flowers is unlikely to think:
+
+Excellent. This male is demonstrating resource expenditure consistent with favourable ancestral reproductive outcomes.
+
+She simply feels happy.
+
+There is an interesting term in philosophy of mind: qualia.
+
+It refers to the subjective, first-person qualities of conscious experience — what it actually feels like to experience something.
+
+The redness of a rose. The pain of touching something hot. The pleasure of intimacy. The peculiar warmth of feeling loved.
+
+Consider touching a burning surface.
+
+You don’t need to understand cellular damage, thermodynamics or the evolutionary advantages of avoiding injury. Pain provides an immediate motivation to withdraw.
+
+Similarly, sexual pleasure can motivate behaviour that historically contributed to reproduction without requiring any conscious desire to reproduce.
+
+Evolution does not need to explain its mechanisms to the organism experiencing them.
+
+Our conscious experiences can be understood, in part, as the subjective expression of biological systems shaped by natural selection.
+
+Romantic attraction may operate in similarly indirect ways.
+
+We experience excitement, longing, jealousy, attachment, comfort and heartbreak without consciously calculating their potential evolutionary functions.
+
+That does not mean there is a specific gene for wanting flowers, hating your ex or falling for a man in finance. Our emotional lives emerge from a complicated interaction between biology, development, culture and personal experience.
+
+But it raises a fascinating possibility:
+
+How much of what we experience as an entirely personal preference is influenced by a history we have never consciously known?
+
+## We have modern lives and ancient minds
+
+The obvious counterargument is that times have changed.
+
+Women can work, own property, accumulate wealth, access contraception, receive social benefits and raise children independently.
+
+A woman no longer needs a male provider in the same way that she might have under certain ancestral conditions.
+
+So why would she still desire one?
+
+One possible explanation is what evolutionary psychologists call evolutionary mismatch.
+
+Our technological and institutional environments can change far more rapidly than the biological processes that shaped many of our psychological tendencies.
+
+Consider our attraction to calorie-rich food.
+
+Under conditions of scarcity, a preference for sugar and fat could be advantageous. In a modern environment filled with supermarkets and fast-food restaurants, the same appetite may produce very different consequences.
+
+The environment changes, but the appetite doesn’t necessarily disappear overnight.
+
+Could something similar happen in romantic psychology?
+
+A woman may be financially independent and still enjoy being provided for. She may be physically capable and still find protectiveness attractive. She may have absolutely no intention of having children and nevertheless desire a partner who embodies qualities historically associated with good parenting.
+
+Human psychology is flexible, and culture can profoundly reshape our preferences. But acquiring the ability to do something independently does not necessarily eliminate the emotional pleasure of someone doing it for us.
+
+Not needing a man and wanting a man to take care of you are two entirely different things.
+
+## Going Dutch: Have we exchanged one rigid ideology for another?
+
+Take the Netherlands, for example, where splitting bills is a well-established social custom.
+
+There is even something charmingly efficient about receiving a Tikkie payment request after a social outing.
+
+In highly egalitarian Northern European cultures, sharing expenses can represent independence, fairness and mutual respect.
+
+And there is absolutely nothing wrong with that.
+
+What I find interesting, however, is what happens when a voluntary expression of independence becomes a social expectation.
+
+Imagine a woman who genuinely enjoys traditional courtship but feels embarrassed admitting it because she worries that it makes her less independent, less progressive or somehow a worse feminist.
+
+Now imagine another woman who genuinely prefers splitting the bill but is told that doing so diminishes her femininity.
+
+Both are being subjected to an external prescription of how a woman ought to behave.
+
+The content of the prescription has changed, but the mechanism remains remarkably similar.
+
+We began by questioning rigid, traditional norms that told women how to live.
+
+Wouldn’t it be ironic if, in attempting to liberate ourselves from them, we simply constructed an entirely new set of rigid norms?
+
+Previously, a woman might have been judged for paying for her own dinner.
+
+In certain contemporary circles, she might feel judged for allowing someone else to pay.
+
+One is considered regressive. The other is considered progressive.
+
+But if neither leaves sufficient room for individual preference, how fundamentally different are they?
+
+This is not an argument against splitting the bill, Dutch culture or gender equality.
+
+It is an argument against turning a particular interpretation of liberation into another obligation.
+
+Freedom loses some of its meaning when everyone is expected to exercise it in exactly the same way.
+
+## The question of morality: Nature is not a moral authority
+
+Now for my little philosophical TED Talk.
+
+One of the most important distinctions we must make when discussing evolutionary psychology is the distinction between explaining behaviour and justifying it.
+
+Just because a psychological tendency has evolutionary origins does not mean that acting upon it is morally acceptable.
+
+Humans may have predispositions towards aggression, jealousy, tribalism, possessiveness and numerous other behaviours that can cause immense suffering.
+
+Consider someone with strong antisocial or aggressive impulses.
+
+The existence of a biological predisposition would not grant that person moral permission to harm another human being.
+
+Biology can help us understand a behaviour. It cannot, on its own, determine whether that behaviour ought to be permitted.
+
+This is related to what philosophers call the is–ought problem, famously articulated by David Hume.
+
+You cannot derive a moral obligation solely from a factual description of reality.
+
+And history offers more than enough examples of scientific findings — and pseudoscientific interpretations of them — being used to justify oppression, discrimination, eugenics and the denial of individual autonomy.
+
+An evolutionary explanation for male protectiveness does not give a man authority over a woman.
+
+An evolutionary explanation for sexual jealousy does not justify controlling your partner.
+
+An evolutionary explanation for pursuing multiple sexual partners does not excuse infidelity.
+
+And an evolutionary explanation for female selectivity does not entitle a woman to someone else’s resources.
+
+Nature provides us with tendencies, possibilities and constraints.
+
+Morality concerns what we choose to do with them.
+
+But the reverse is equally important.
+
+We should not deny the possibility of biological differences simply because we fear their political or moral implications.
+
+Scientific inquiry should not begin with a morally desirable conclusion and work backwards to construct a convenient version of reality.
+
+If our moral framework depends on denying inconvenient facts, how intellectually reliable can that framework be?
+
+I would much rather construct a society that acknowledges human differences while protecting equal dignity, rights and autonomy than one that requires everyone to be psychologically identical before granting them equality.
+
+We do not have to be the same to be equally valuable.
+
+## So, should he pay for dinner?
+
+Personally, I think there is a considerable moral difference between acting upon a destructive psychological impulse and enjoying the fact that someone bought you a cappuccino.
+
+Not every inherited tendency needs to be suppressed.
+
+Not every traditional romantic gesture needs to be dismantled.
+
+And not every asymmetry in a relationship constitutes oppression.
+
+Two people can contribute differently to a relationship while remaining equally respected within it.
+
+A man can enjoy providing without believing he owns his partner. A woman can enjoy being provided for without surrendering her independence.
+
+Equally, two people can split every expense, share every responsibility and find tremendous fulfilment in that arrangement.
+
+What matters is whether these dynamics are mutually desired, freely chosen and grounded in respect.
+
+The objective of understanding our psychology should not be to replace social determinism with biological determinism.
+
+It should be to give ourselves a greater degree of informed agency.
+
+So, if you want a man to court you, bring you flowers, pay for dinner and make you feel protected, you need not automatically feel guilty about it.
+
+If you prefer an entirely symmetrical relationship, you need not feel any less feminine for that either.
+
+Neither your evolutionary history nor the prevailing cultural ideology should have the final authority over how you conduct your romantic life.
+
+Understand your biology. Question your conditioning. Examine your desires. Respect the autonomy of the person sitting across from you.
+
+And then decide for yourself.
+
+Because perhaps the greatest achievement of human evolution is not that it gave us certain instincts, but that it gave us the capacity to reflect upon them.
+
+As for who pays for dinner?
+
+I’ll leave that between you and your date.
+
+⸻
+
+Further reading
+
+* Robert Trivers (1972), Parental Investment and Sexual Selection.
+* Walter et al. (2020), Sex Differences in Mate Preferences Across 45 Countries.
+* Buss & Schmitt (2019), Mate Preferences and Their Behavioral Manifestations.
+* The Evolution of Human Infancy: Why It Helps to Be Helpless.
+* Broadening Perspectives on the Evolution of Human Paternal Care and Fathers’ Effects on Children.
+* Eastwick & Finkel (2008), Do People Know What They Initially Desire in a Romantic Partner?.c:T4f93,On evolutionary psychology, feminine desires, gender equality, and the freedom to want what we want.
+
+“Looking for a man in finance, trust fund, 6’5”, blue eyes.”
+
+There is something hilariously revealing about a few seconds of internet-famous lyrics.
+
+We want the height, the looks, the money, the ambition, the emotional intelligence, the protection, the tenderness, and preferably all of it packaged into one human being.
+
+And then, rather ironically, a guy who ticks almost none of your boxes walks into your life, pursues you persistently, and a few months later, you find yourself absolutely head over heels in love with him.
+
+Only to discover that the pursuit was perhaps more exciting to him than the relationship itself. You were the prize, and once he had you, he didn’t quite know what to do with you.
+
+Human romantic behaviour is a beautifully contradictory thing.
+
+From having a man pay for your coffee to receiving an unexpected bouquet of flowers, having him open your car door, or feeling reassured when he puts his arm around you in a crowded nightclub — these seemingly insignificant gestures may offer glimpses into a much deeper psychological history.
+
+In my own dating experience, the dynamics between men and women have been remarkably asymmetrical. Yet we live in a society that increasingly encourages symmetry.
+
+You both work a corporate nine-to-five. You both earn a decent salary. You are perfectly capable of paying for your own dinner.
+
+So why does it still feel romantic when he pays?
+
+And why, somewhere in the back of your mind, do you feel a little guilty for enjoying it?
+
+## Equality, but at what expense?
+
+There are understandable reasons to question traditional gender roles. Financial dependence, rigid expectations of femininity and male authority have historically been used to restrict women’s autonomy.
+
+But does dismantling these structures also require dismantling the psychological preferences that sometimes accompany them?
+
+Are we supposed to stop finding something attractive because it doesn’t align neatly with our contemporary understanding of equality?
+
+In this article, I want to explore some plausible evolutionary explanations for why men and women may experience dating differently.
+
+I am not particularly interested in assigning numerical percentages to nature versus nurture. Nor am I suggesting that every woman desires the same things, or that every man operates according to an identical psychological blueprint.
+
+Human behaviour is far too complicated for that.
+
+What interests me is the possibility that some of our romantic preferences have biological roots that predate the social institutions we now associate them with.
+
+And to understand that possibility, we need to go considerably further back than feminism, capitalism, marriage, or even civilisation itself.
+
+We need to start with a sperm and an egg.
+
+## The original biological inequality
+
+One of the most fundamental reproductive differences between males and females begins at the microscopic level.
+
+Evolutionary biologists call it anisogamy — the difference in size and characteristics between male and female reproductive cells.
+
+The sperm: small, mobile, produced in abundance and relatively inexpensive to produce individually.
+
+The ovum: large, resource-rich, limited in number and typically released once during a menstrual cycle.
+
+This seemingly insignificant biological asymmetry has potentially enormous evolutionary implications.
+
+A man’s minimum biological contribution to conception can be remarkably small. A woman’s reproductive investment, however, can extend far beyond the egg itself.
+
+Menstruation. Pregnancy. Childbirth. Recovery. Lactation.
+
+Nine months of pregnancy alone represent an extraordinary physiological investment.
+
+Hypothetically, a man could father children with several different women within a relatively short period. A woman cannot carry dozens of pregnancies simultaneously.
+
+From an evolutionary perspective, the minimum biological costs of reproduction are fundamentally unequal.
+
+This brings us to Robert Trivers’ parental investment theory, introduced in 1972. Broadly speaking, it proposes that differences in reproductive investment can influence mating competition and selectivity.
+
+Under ancestral conditions, a poorly chosen sexual encounter could have substantially greater reproductive consequences for a woman than for a man.
+
+A man might, under certain circumstances, increase his reproductive success through multiple sexual partners. A woman might benefit more from carefully evaluating the quality, reliability and willingness to invest of a potential partner.
+
+Physical strength, health, social standing and access to resources could all have represented potentially useful information about a prospective mate.
+
+Interestingly, a 2020 study involving 14,399 participants across 45 countries found that women, on average, placed greater importance on financial prospects in a partner, while men placed greater importance on physical attractiveness and youth.
+
+These are statistical tendencies, not universal rules. They also do not establish how much of these differences is genetic rather than cultural.
+
+And what people claim to want is not necessarily what makes them fall in love. Speed-dating research has found that people’s stated preferences can be surprisingly poor predictors of their actual romantic attraction.
+
+Which might explain what happened to that imaginary man in finance.
+
+## Why didn’t men simply leave?
+
+If the minimum reproductive investment of a male is so small, an interesting question arises.
+
+Why did human males evolve the capacity for such profound emotional attachment, paternal devotion and long-term romantic commitment?
+
+Why stick around when, biologically speaking, you could potentially reproduce again elsewhere?
+
+Among chimpanzees, one of our closest living evolutionary relatives, intensive paternal provisioning is not the norm.
+
+Humans, however, developed a rather expensive problem.
+
+Babies.
+
+Incredibly demanding, disproportionately large-brained, spectacularly helpless babies.
+
+As our ancestors evolved upright locomotion and increasingly large brains, the relationship between childbirth, pelvic anatomy, maternal energy expenditure and infant development became particularly complicated.
+
+The precise evolutionary explanation for human infant helplessness remains debated, but the outcome is unmistakable.
+
+A newborn chimpanzee can cling to its mother’s body relatively early in life. A newborn horse can stand within hours. Many young animals become independently mobile astonishingly quickly.
+
+A human newborn, meanwhile, cannot even support the weight of its own head.
+
+And long after learning to walk, human children remain dependent on others for years.
+
+Imagine raising one under prehistoric conditions.
+
+Gathering food, nursing an infant, protecting yourself from predators, maintaining shelter and caring for other children — without supermarkets, hospitals, maternity leave or a food delivery app.
+
+Suddenly, having someone who sticks around becomes an enormous advantage.
+
+Paternal investment, cooperation between partners, and assistance from extended family and the wider community could significantly improve the prospects of raising surviving offspring.
+
+Men who invested in their children could, under certain circumstances, achieve greater reproductive success than those who pursued additional mating opportunities at the expense of existing offspring.
+
+This is one of the proposed explanations for the evolution of human pair-bonding and paternal care.
+
+Of course, human monogamy is neither universal nor attributable to one evolutionary event. Our ancestors developed remarkably flexible systems of mating, parenting and cooperation.
+
+But there is something wonderfully amusing about the possibility that some of humanity’s most celebrated experiences — eternal love, romantic poetry, Shakespearean sonnets, Valentine’s Day and entire genres of cinema — owe part of their evolutionary history to an exceptionally helpless toddler somewhere in the prehistoric wilderness.
+
+## Flowers, dinner dates and the evolutionary logic of courtship
+
+Now imagine being an ancestral woman attempting to distinguish between two men.
+
+One is interested in a sexual encounter.
+
+The other is interested in a sexual encounter and is willing to remain present, invest resources, provide protection and participate in raising a child.
+
+How do you tell them apart?
+
+Unfortunately, there is no questionnaire that reliably establishes someone’s intentions.
+
+But there is behaviour.
+
+Time. Effort. Consistency. Generosity. Patience. Emotional attentiveness.
+
+From an evolutionary perspective, courtship may partly function as a means of evaluating a potential partner’s willingness to invest.
+
+Someone who dedicates time, attention and resources to another person may be communicating something beyond immediate attraction.
+
+Perhaps this is part of what makes certain romantic gestures so emotionally compelling.
+
+The flowers themselves are practically useless. They wilt within a week. You probably earn enough to buy them yourself.
+
+The coffee costs four euros. You are not in financial distress.
+
+And you are perfectly capable of opening your own car door.
+
+Yet the gesture feels good.
+
+Perhaps because the object itself is not necessarily what matters.
+
+It is what the object represents.
+
+I thought about you.
+
+I am willing to make an effort for you.
+
+Your well-being matters to me.
+
+This is not to suggest that paying for dinner proves a man’s suitability as a partner. People can perform generosity, manufacture affection and use courtship strategically.
+
+An expensive bouquet is not a certificate of emotional maturity. Persistent pursuit is not proof of commitment, particularly when it disregards someone else’s boundaries.
+
+The distinction between someone who wants to win you and someone who wants to love you often becomes apparent only when the pursuit is over.
+
+Nevertheless, the psychological appeal of being invested in is worth examining.
+
+## We experience feelings, not evolutionary calculations
+
+Here is where things become particularly interesting.
+
+None of this needs to be conscious.
+
+A woman receiving flowers is unlikely to think:
+
+Excellent. This male is demonstrating resource expenditure consistent with favourable ancestral reproductive outcomes.
+
+She simply feels happy.
+
+There is an interesting term in philosophy of mind: qualia.
+
+It refers to the subjective, first-person qualities of conscious experience — what it actually feels like to experience something.
+
+The redness of a rose. The pain of touching something hot. The pleasure of intimacy. The peculiar warmth of feeling loved.
+
+Consider touching a burning surface.
+
+You don’t need to understand cellular damage, thermodynamics or the evolutionary advantages of avoiding injury. Pain provides an immediate motivation to withdraw.
+
+Similarly, sexual pleasure can motivate behaviour that historically contributed to reproduction without requiring any conscious desire to reproduce.
+
+Evolution does not need to explain its mechanisms to the organism experiencing them.
+
+Our conscious experiences can be understood, in part, as the subjective expression of biological systems shaped by natural selection.
+
+Romantic attraction may operate in similarly indirect ways.
+
+We experience excitement, longing, jealousy, attachment, comfort and heartbreak without consciously calculating their potential evolutionary functions.
+
+That does not mean there is a specific gene for wanting flowers, hating your ex or falling for a man in finance. Our emotional lives emerge from a complicated interaction between biology, development, culture and personal experience.
+
+But it raises a fascinating possibility:
+
+How much of what we experience as an entirely personal preference is influenced by a history we have never consciously known?
+
+## We have modern lives and ancient minds
+
+The obvious counterargument is that times have changed.
+
+Women can work, own property, accumulate wealth, access contraception, receive social benefits and raise children independently.
+
+A woman no longer needs a male provider in the same way that she might have under certain ancestral conditions.
+
+So why would she still desire one?
+
+One possible explanation is what evolutionary psychologists call evolutionary mismatch.
+
+Our technological and institutional environments can change far more rapidly than the biological processes that shaped many of our psychological tendencies.
+
+Consider our attraction to calorie-rich food.
+
+Under conditions of scarcity, a preference for sugar and fat could be advantageous. In a modern environment filled with supermarkets and fast-food restaurants, the same appetite may produce very different consequences.
+
+The environment changes, but the appetite doesn’t necessarily disappear overnight.
+
+Could something similar happen in romantic psychology?
+
+A woman may be financially independent and still enjoy being provided for. She may be physically capable and still find protectiveness attractive. She may have absolutely no intention of having children and nevertheless desire a partner who embodies qualities historically associated with good parenting.
+
+Human psychology is flexible, and culture can profoundly reshape our preferences. But acquiring the ability to do something independently does not necessarily eliminate the emotional pleasure of someone doing it for us.
+
+Not needing a man and wanting a man to take care of you are two entirely different things.
+
+## Going Dutch: Have we exchanged one rigid ideology for another?
+
+Take the Netherlands, for example, where splitting bills is a well-established social custom.
+
+There is even something charmingly efficient about receiving a Tikkie payment request after a social outing.
+
+In highly egalitarian Northern European cultures, sharing expenses can represent independence, fairness and mutual respect.
+
+And there is absolutely nothing wrong with that.
+
+What I find interesting, however, is what happens when a voluntary expression of independence becomes a social expectation.
+
+Imagine a woman who genuinely enjoys traditional courtship but feels embarrassed admitting it because she worries that it makes her less independent, less progressive or somehow a worse feminist.
+
+Now imagine another woman who genuinely prefers splitting the bill but is told that doing so diminishes her femininity.
+
+Both are being subjected to an external prescription of how a woman ought to behave.
+
+The content of the prescription has changed, but the mechanism remains remarkably similar.
+
+We began by questioning rigid, traditional norms that told women how to live.
+
+Wouldn’t it be ironic if, in attempting to liberate ourselves from them, we simply constructed an entirely new set of rigid norms?
+
+Previously, a woman might have been judged for paying for her own dinner.
+
+In certain contemporary circles, she might feel judged for allowing someone else to pay.
+
+One is considered regressive. The other is considered progressive.
+
+But if neither leaves sufficient room for individual preference, how fundamentally different are they?
+
+This is not an argument against splitting the bill, Dutch culture or gender equality.
+
+It is an argument against turning a particular interpretation of liberation into another obligation.
+
+Freedom loses some of its meaning when everyone is expected to exercise it in exactly the same way.
+
+## The question of morality: Nature is not a moral authority
+
+Now for my little philosophical TED Talk.
+
+One of the most important distinctions we must make when discussing evolutionary psychology is the distinction between explaining behaviour and justifying it.
+
+Just because a psychological tendency has evolutionary origins does not mean that acting upon it is morally acceptable.
+
+Humans may have predispositions towards aggression, jealousy, tribalism, possessiveness and numerous other behaviours that can cause immense suffering.
+
+Consider someone with strong antisocial or aggressive impulses.
+
+The existence of a biological predisposition would not grant that person moral permission to harm another human being.
+
+Biology can help us understand a behaviour. It cannot, on its own, determine whether that behaviour ought to be permitted.
+
+This is related to what philosophers call the is–ought problem, famously articulated by David Hume.
+
+You cannot derive a moral obligation solely from a factual description of reality.
+
+And history offers more than enough examples of scientific findings — and pseudoscientific interpretations of them — being used to justify oppression, discrimination, eugenics and the denial of individual autonomy.
+
+An evolutionary explanation for male protectiveness does not give a man authority over a woman.
+
+An evolutionary explanation for sexual jealousy does not justify controlling your partner.
+
+An evolutionary explanation for pursuing multiple sexual partners does not excuse infidelity.
+
+And an evolutionary explanation for female selectivity does not entitle a woman to someone else’s resources.
+
+Nature provides us with tendencies, possibilities and constraints.
+
+Morality concerns what we choose to do with them.
+
+But the reverse is equally important.
+
+We should not deny the possibility of biological differences simply because we fear their political or moral implications.
+
+Scientific inquiry should not begin with a morally desirable conclusion and work backwards to construct a convenient version of reality.
+
+If our moral framework depends on denying inconvenient facts, how intellectually reliable can that framework be?
+
+I would much rather construct a society that acknowledges human differences while protecting equal dignity, rights and autonomy than one that requires everyone to be psychologically identical before granting them equality.
+
+We do not have to be the same to be equally valuable.
+
+## So, should he pay for dinner?
+
+Personally, I think there is a considerable moral difference between acting upon a destructive psychological impulse and enjoying the fact that someone bought you a cappuccino.
+
+Not every inherited tendency needs to be suppressed.
+
+Not every traditional romantic gesture needs to be dismantled.
+
+And not every asymmetry in a relationship constitutes oppression.
+
+Two people can contribute differently to a relationship while remaining equally respected within it.
+
+A man can enjoy providing without believing he owns his partner. A woman can enjoy being provided for without surrendering her independence.
+
+Equally, two people can split every expense, share every responsibility and find tremendous fulfilment in that arrangement.
+
+What matters is whether these dynamics are mutually desired, freely chosen and grounded in respect.
+
+The objective of understanding our psychology should not be to replace social determinism with biological determinism.
+
+It should be to give ourselves a greater degree of informed agency.
+
+So, if you want a man to court you, bring you flowers, pay for dinner and make you feel protected, you need not automatically feel guilty about it.
+
+If you prefer an entirely symmetrical relationship, you need not feel any less feminine for that either.
+
+Neither your evolutionary history nor the prevailing cultural ideology should have the final authority over how you conduct your romantic life.
+
+Understand your biology. Question your conditioning. Examine your desires. Respect the autonomy of the person sitting across from you.
+
+And then decide for yourself.
+
+Because perhaps the greatest achievement of human evolution is not that it gave us certain instincts, but that it gave us the capacity to reflect upon them.
+
+As for who pays for dinner?
+
+I’ll leave that between you and your date.
+
+⸻
+
+Further reading
+
+* Robert Trivers (1972), Parental Investment and Sexual Selection.
+* Walter et al. (2020), Sex Differences in Mate Preferences Across 45 Countries.
+* Buss & Schmitt (2019), Mate Preferences and Their Behavioral Manifestations.
+* The Evolution of Human Infancy: Why It Helps to Be Helpless.
+* Broadening Perspectives on the Evolution of Human Paternal Care and Fathers’ Effects on Children.
+* Eastwick & Finkel (2008), Do People Know What They Initially Desire in a Romantic Partner?.b:{"id":"2MAhSvXdxHLmSoSZizP7fI","createdAt":"December 7th, 2026 7:08 PM","title":"Who Pays for Dinner? A Few Million Years of Evolution and the Paradox of Modern Dating","thumbnail":"https://images.ctfassets.net/ud4ywsjg17po/1WOnrm7s9Nww45eUFrPdCP/9ae4a9c3ce9b371efd54a68d3b3606fd/image.png","thumbnailCourtesy":"https://in.pinterest.com/pin/805862927103188609/","thumbnailCourtesyText":"The Pride of Dijon by William John Hennessy","data":"$c","keywords":"evolution"}
+2:[["$","$L8",null,{"item":{"id":"2MAhSvXdxHLmSoSZizP7fI","createdAt":"December 7th, 2026 7:08 PM","title":"Who Pays for Dinner? A Few Million Years of Evolution and the Paradox of Modern Dating","thumbnail":"https://images.ctfassets.net/ud4ywsjg17po/1WOnrm7s9Nww45eUFrPdCP/9ae4a9c3ce9b371efd54a68d3b3606fd/image.png","thumbnailCourtesy":"https://in.pinterest.com/pin/805862927103188609/","thumbnailCourtesyText":"The Pride of Dijon by William John Hennessy","data":"$9","keywords":"evolution"}}],["$","$La",null,{"item":"$b"}]]
